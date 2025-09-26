@@ -301,6 +301,6 @@ This project is licensed under the **MIT License**.
 
 **Built with ❤️ by [sarans-h](https://github.com/sarans-h)**
 
-*TalkWithPdf Backend - Express TypeScript Authentication Service*
+*TalkWithPdf Backend*
 
 </div>
